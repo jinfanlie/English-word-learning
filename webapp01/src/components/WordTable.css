@@ -1,0 +1,30 @@
+/* 新增朗读按钮样式 */
+.speak-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  margin-left: 8px;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+.speak-btn:hover {
+  transform: scale(1.2);
+}
+
+.speak-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 调整例句容器样式 */
+.example-container {
+  display: flex;
+  align-items: center;
+}
+
+/* 调整操作列宽度 */
+.action-column {
+  min-width: 150px;
+}
